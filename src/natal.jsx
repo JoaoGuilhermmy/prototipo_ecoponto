@@ -7,6 +7,10 @@ const P=[
  {id:2,name:'EcoPonto Midway Mall',address:'Av. Bernardo Vieira, 3775 · Tirol',distance:'3,1 km',hours:'Todos os dias · 10h às 22h',types:['Pilhas','Baterias','Celulares'],query:'Midway Mall, Natal RN',color:'#efb94b'},
  {id:3,name:'Ponto Verde Natal Shopping',address:'Av. Sen. Salgado Filho, 2234 · Candelária',distance:'4,3 km',hours:'Todos os dias · 10h às 22h',types:['Celulares','Eletrodomésticos','Cabos'],query:'Natal Shopping, Natal RN',color:'#54b895'},
  {id:4,name:'Central de Reciclagem Ribeira',address:'Rua Chile · Ribeira',distance:'5,8 km',hours:'Seg–Sex · 08h às 16h',types:['Monitores','Impressoras','Peças'],query:'Ribeira, Natal RN',color:'#8fc365'}
+ ,{id:5,name:'EcoPonto Praia Shopping',address:'Av. Eng. Roberto Freire, 8790 · Ponta Negra',distance:'7,2 km',hours:'Todos os dias · 10h às 22h',types:['Celulares','Pilhas','Cabos'],query:'Praia Shopping, Natal RN',color:'#5baad1'}
+ ,{id:6,name:'EcoPonto Partage Norte Shopping',address:'Av. Dr. João Medeiros Filho, 2395 · Potengi',distance:'8,4 km',hours:'Todos os dias · 10h às 22h',types:['Computadores','Baterias','Cabos'],query:'Partage Norte Shopping Natal RN',color:'#9dbe56'}
+ ,{id:7,name:'Ponto de Entrega Via Direta',address:'Av. Sen. Salgado Filho, 1655 · Lagoa Nova',distance:'2,6 km',hours:'Seg–Sáb · 09h às 19h',types:['Celulares','Impressoras','Peças'],query:'Via Direta Shopping, Natal RN',color:'#cb9e57'}
+ ,{id:8,name:'EcoPonto Arena das Dunas',address:'Av. Prudente de Morais, 5121 · Lagoa Nova',distance:'3,7 km',hours:'Seg–Sex · 08h às 18h',types:['Eletrodomésticos','Monitores','Cabos'],query:'Arena das Dunas, Natal RN',color:'#65a889'}
 ];
 const cats=[['📱','Celulares'],['💻','Computadores'],['🖥️','Monitores'],['🔌','Cabos'],['🔋','Baterias'],['🖨️','Impressoras'],['🏠','Eletros'],['⚙️','Componentes']];
 const nav=[['map','⌖','Início'],['points','◉','Pontos'],['schedule','▣','Coleta'],['guide','◈','Guia'],['add','＋','Adicionar'],['profile','☺','Perfil']];
