@@ -5,3 +5,4 @@
 .guide-detail .guide-intro{font-size:14px;line-height:1.55;color:#eef7ed}.guide-detail ol{padding-left:20px;margin:8px 0 18px;color:#d8e8de;font-size:13px;line-height:1.6}.guide-detail li{padding:4px 0}.guide-tip{background:#2b6651;border-radius:9px;padding:11px 12px;font-size:12px;line-height:1.45;color:#f3f8e9}.guide-detail h3{margin-bottom:6px}
 .three{display:grid;grid-template-columns:.7fr 1fr 1.5fr;gap:16px}.summary small{color:#5d9a4d;font-weight:600}@media(max-width:800px){.three{grid-template-columns:1fr}}
 form.form{max-width:900px;margin:22px auto 0;padding:32px 38px}form.form .submit{margin-top:4px}@media(max-width:800px){form.form{padding:20px;margin-top:16px}}
+.cat-grid small{display:none}.multi-select{min-height:118px;padding:8px}.multi-select option{padding:6px;border-radius:4px}.form label>small{font-size:10px;color:#718077;font-weight:400}
